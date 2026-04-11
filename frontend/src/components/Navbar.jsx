@@ -42,8 +42,16 @@ const Navbar = () => {
           <h2 className="neon-text" style={{ margin: 0, fontSize: '1.5rem' }}>VoyageTogo</h2>
         </Link>
 
-        {/* Menu desktop */}
-        <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'center' }}>
+        {/* Bouton Hamburger Mobile */}
+        <button 
+          className="mobile-menu-btn" 
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+        >
+          {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+        </button>
+
+        {/* Menu Desktop */}
+        <div className="desktop-menu">
           {isLoggedIn ? (
             <>
               <Link to="/dashboard" style={{ fontWeight: 500, color: '#00f3ff', textDecoration: 'none' }}>
@@ -62,28 +70,11 @@ const Navbar = () => {
                 🎧 Support
               </Link>
 
-              <div style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '1rem',
-                paddingLeft: '1.5rem',
-                borderLeft: '1px solid rgba(0, 243, 255, 0.2)'
-              }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', paddingLeft: '1.5rem', borderLeft: '1px solid rgba(0, 243, 255, 0.2)' }}>
                 <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
                   {userEmail}
                 </span>
-                <button
-                  onClick={handleLogout}
-                  className="btn-neon"
-                  style={{
-                    padding: '0.5rem 1rem',
-                    border: 'none',
-                    cursor: 'pointer',
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '0.5rem'
-                  }}
-                >
+                <button onClick={handleLogout} className="btn-neon" style={{ padding: '0.5rem 1rem', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                   <LogOut size={18} />
                   Déconnexion
                 </button>
@@ -99,6 +90,38 @@ const Navbar = () => {
                 Connexion
               </Link>
               <Link to="/register" className="btn-solid" style={{ padding: '0.5rem 1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                <User size={18} />
+                S'inscrire
+              </Link>
+            </>
+          )}
+        </div>
+
+        {/* Menu Mobile Flottant */}
+        <div className={`mobile-menu ${mobileMenuOpen ? 'open' : ''}`}>
+          {isLoggedIn ? (
+            <>
+              <Link to="/dashboard" onClick={() => setMobileMenuOpen(false)} style={{ fontWeight: 500, color: '#00f3ff', textDecoration: 'none', width: '100%', textAlign: 'center' }}>🌍 Trajets</Link>
+              <Link to="/mes-reservations" onClick={() => setMobileMenuOpen(false)} style={{ fontWeight: 500, color: '#00f3ff', textDecoration: 'none', width: '100%', textAlign: 'center' }}>📋 Mes réservations</Link>
+              <Link to="/profile" onClick={() => setMobileMenuOpen(false)} style={{ fontWeight: 500, color: '#00f3ff', textDecoration: 'none', width: '100%', textAlign: 'center' }}>👤 Profil</Link>
+              <Link to="/avis" onClick={() => setMobileMenuOpen(false)} style={{ fontWeight: 500, color: '#00f3ff', textDecoration: 'none', width: '100%', textAlign: 'center' }}>⭐ Avis</Link>
+              <Link to="/support" onClick={() => setMobileMenuOpen(false)} style={{ fontWeight: 500, color: '#00f3ff', textDecoration: 'none', width: '100%', textAlign: 'center' }}>🎧 Support</Link>
+              <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>{userEmail}</span>
+              <button onClick={() => { handleLogout(); setMobileMenuOpen(false); }} className="btn-neon" style={{ width: '100%', justifyContent: 'center' }}>
+                <LogOut size={18} />
+                Déconnexion
+              </button>
+            </>
+          ) : (
+            <>
+              <Link to="/dashboard" onClick={() => setMobileMenuOpen(false)} style={{ fontWeight: 500, color: '#00f3ff', textDecoration: 'none', width: '100%', textAlign: 'center' }}>
+                Trajets
+              </Link>
+              <Link to="/login" onClick={() => setMobileMenuOpen(false)} className="btn-neon" style={{ width: '100%', justifyContent: 'center' }}>
+                <LogIn size={18} />
+                Connexion
+              </Link>
+              <Link to="/register" onClick={() => setMobileMenuOpen(false)} className="btn-solid" style={{ width: '100%', justifyContent: 'center' }}>
                 <User size={18} />
                 S'inscrire
               </Link>

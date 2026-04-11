@@ -128,3 +128,53 @@ a:hover {
   border-color: var(--primary-blue);
   box-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
 }
+
+/* Responsive Navbar */
+.desktop-menu {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--primary-blue);
+  cursor: pointer;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none !important;
+  }
+  
+  .mobile-menu-btn {
+    display: block;
+  }
+  
+  .mobile-menu.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: rgba(5, 5, 5, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 243, 255, 0.2);
+    padding: 1.5rem;
+    gap: 1.5rem;
+    align-items: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+  }
+  
+  .mobile-menu .btn-neon, .mobile-menu .btn-solid {
+    width: 100%;
+    justify-content: center;
+  }
+}
