@@ -86,7 +86,7 @@ Vous pouvez déployer **gratuitement** et en un clic l'interface utilisateur (Fr
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/tresor1er/mini_agence_de-voyage_togo&root-directory=frontend)
 
-> **Une fois déployé, remplacez ce texte par votre lien Vercel ! (ex: https://mini-agence-frontend.vercel.app)**
+> **🌟 Lien vers l'application :** [https://mini-agence-de-voyage-togo.vercel.app](https://mini-agence-de-voyage-togo.vercel.app)
 
 > 🚧 **Information concernant l'hébergement Backend :** Le déploiement complet d'une architecture à plusieurs microservices (Spring Boot, PostgreSQL) nécessite des serveurs dédiés (AWS, Google Cloud, Render). Le code source présent sur ce dépôt est complet et prêt pour la production.
 
