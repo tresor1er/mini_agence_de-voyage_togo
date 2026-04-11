@@ -25,7 +25,18 @@ const proxyOptions = (port) => ({
   pathRewrite: function (path, req) { return path; },
   logLevel: 'info',
   onProxyReq: (proxyReq, req, res) => {
-    // Retirer ou conserver l'header bypass de localtunnel si nécessaire pour ne pas perturber Spring Boot
+    // Écraser l'Origin pour duper Spring Boot (CORS)
+    proxyReq.setHeader('Origin', 'http://localhost:5173');
+    proxyReq.setHeader('Referer', 'http://localhost:5173');
+  },
+  onProxyRes: (proxyRes, req, res) => {
+    // Supprimer les headers CORS renvoyés par Spring Boot
+    delete proxyRes.headers['access-control-allow-origin'];
+    delete proxyRes.headers['access-control-allow-credentials'];
+    delete proxyRes.headers['access-control-allow-methods'];
+    delete proxyRes.headers['access-control-allow-headers'];
+    // Forcer l'autorisation pour Vercel (en plus du middleware cors)
+    proxyRes.headers['Access-Control-Allow-Origin'] = '*';
   }
 });
 
