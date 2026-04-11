@@ -82,8 +82,13 @@ Le backend est divisé en plusieurs microservices autonomes pour garantir l'évo
 
 ## 🔗 Démonstration en Ligne / Projet Live
 
-> 🚧 **Information concernant l'hébergement :** Le déploiement complet d'une architecture à plusieurs microservices nécessite des serveurs conséquents (AWS, Google Cloud, DigitalOcean). Ce dépôt GitHub inclut la totalité du code source pour exécuter l'application en environnement réel.
-> Un lien de déploiement (Vercel ou Netlify) vers la partie client (Frontend) pourra être inséré ultérieurement ici !
+Vous pouvez déployer **gratuitement** et en un clic l'interface utilisateur (Frontend) sur Vercel grâce à ce bouton :
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/tresor1er/mini_agence_de-voyage_togo&root-directory=frontend)
+
+> **Une fois déployé, remplacez ce texte par votre lien Vercel ! (ex: https://mini-agence-frontend.vercel.app)**
+
+> 🚧 **Information concernant l'hébergement Backend :** Le déploiement complet d'une architecture à plusieurs microservices (Spring Boot, PostgreSQL) nécessite des serveurs dédiés (AWS, Google Cloud, Render). Le code source présent sur ce dépôt est complet et prêt pour la production.
 
 ---
 **Développé avec passion pour faciliter les voyages au Togo ! 🇹🇬**
