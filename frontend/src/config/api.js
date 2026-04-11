@@ -1,24 +1,31 @@
 import axios from 'axios';
 
-// Configuration API centralisée
-const API_GATEWAY = 'http://localhost:8070/api/gateway';
-const API_AVAILABILITY = 'http://localhost:8083/api/availability';
-const API_PRICING = 'http://localhost:8084/api/pricing';
-const API_ORDERS = 'http://localhost:8085/api/orders';
-const API_INVOICES = 'http://localhost:8086/api/invoices';
-const API_PROFILES = 'http://localhost:8087/api/profiles';
-const API_REVIEWS = 'http://localhost:8088/api/reviews';
-const API_SUPPORT = 'http://localhost:8089/api/support';
-const API_ANALYTICS = 'http://localhost:8090/api/analytics';
-const API_NOTIFICATIONS = 'http://localhost:8091/api/notifications';
-const API_AUTH = 'http://localhost:8081/api/auth';
-const API_TRAJETS = 'http://localhost:8082/api/trajets';
+// Définition de l'URL de base dynamique
+// En local, on utilise le Proxy sur 8080. En ligne, on utilise le tunnel.
+const BASE_URL = window.location.hostname === 'localhost' 
+    ? 'http://localhost:8080' 
+    : 'https://minitogo-api.loca.lt';
+
+// Configuration API centralisée (via Proxy)
+const API_GATEWAY = `${BASE_URL}/api/gateway`;
+const API_AVAILABILITY = `${BASE_URL}/api/availability`;
+const API_PRICING = `${BASE_URL}/api/pricing`;
+const API_ORDERS = `${BASE_URL}/api/orders`;
+const API_INVOICES = `${BASE_URL}/api/invoices`;
+const API_PROFILES = `${BASE_URL}/api/profiles`;
+const API_REVIEWS = `${BASE_URL}/api/reviews`;
+const API_SUPPORT = `${BASE_URL}/api/support`;
+const API_ANALYTICS = `${BASE_URL}/api/analytics`;
+const API_NOTIFICATIONS = `${BASE_URL}/api/notifications`;
+const API_AUTH = `${BASE_URL}/api/auth`;
+const API_TRAJETS = `${BASE_URL}/api/trajets`;
 
 // Instance axios personnalisée
 const apiClient = axios.create({
   timeout: 10000,
   headers: {
     'Content-Type': 'application/json',
+    'Bypass-Tunnel-Reminder': 'true', // Requis pour contourner l'avertissement de localtunnel
   },
 });
 
