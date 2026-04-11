@@ -1,0 +1,6 @@
+/home/lastking/Bureau/programantion-repartie/pricing-service/src/main/java/com/example/pricing_service/PricingServiceApplication.java
+/home/lastking/Bureau/programantion-repartie/pricing-service/src/main/java/com/example/pricing_service/controller/PricingController.java
+/home/lastking/Bureau/programantion-repartie/pricing-service/src/main/java/com/example/pricing_service/dto/PricingRequest.java
+/home/lastking/Bureau/programantion-repartie/pricing-service/src/main/java/com/example/pricing_service/model/Promotion.java
+/home/lastking/Bureau/programantion-repartie/pricing-service/src/main/java/com/example/pricing_service/repository/PromotionRepository.java
+/home/lastking/Bureau/programantion-repartie/pricing-service/src/main/java/com/example/pricing_service/service/PricingService.java

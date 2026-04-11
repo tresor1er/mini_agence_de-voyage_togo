@@ -1,0 +1,5 @@
+/home/lastking/Bureau/programantion-repartie/review-service/src/main/java/com/example/review_service/ReviewServiceApplication.java
+/home/lastking/Bureau/programantion-repartie/review-service/src/main/java/com/example/review_service/controller/ReviewController.java
+/home/lastking/Bureau/programantion-repartie/review-service/src/main/java/com/example/review_service/model/Review.java
+/home/lastking/Bureau/programantion-repartie/review-service/src/main/java/com/example/review_service/repository/ReviewRepository.java
+/home/lastking/Bureau/programantion-repartie/review-service/src/main/java/com/example/review_service/service/ReviewService.java

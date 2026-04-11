@@ -1,0 +1,5 @@
+com/example/analytics_service/controller/AnalyticsController.class
+com/example/analytics_service/AnalyticsServiceApplication.class
+com/example/analytics_service/service/AnalyticsService.class
+com/example/analytics_service/model/AnalyticsEvent.class
+com/example/analytics_service/repository/AnalyticsEventRepository.class

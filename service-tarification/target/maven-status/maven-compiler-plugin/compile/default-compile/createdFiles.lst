@@ -1,0 +1,6 @@
+com/example/pricing_service/model/Promotion.class
+com/example/pricing_service/controller/PricingController.class
+com/example/pricing_service/repository/PromotionRepository.class
+com/example/pricing_service/PricingServiceApplication.class
+com/example/pricing_service/dto/PricingRequest.class
+com/example/pricing_service/service/PricingService.class

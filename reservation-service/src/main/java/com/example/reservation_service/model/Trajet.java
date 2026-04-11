@@ -19,7 +19,7 @@ public class Trajet {
     private String villeDepart;
     private String villeArrivee;
     private String dateDepart;
-    private String nombreSiegesTotal;
-    private String prix;
+    private Integer nombreSiegesTotal;
+    private Double prix;
 
 }

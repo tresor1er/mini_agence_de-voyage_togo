@@ -1,0 +1,6 @@
+com/example/support_service/SupportServiceApplication.class
+com/example/support_service/repository/SupportTicketRepository.class
+com/example/support_service/model/SupportTicket.class
+com/example/support_service/controller/SupportTicketController.class
+com/example/support_service/model/TicketStatus.class
+com/example/support_service/service/SupportTicketService.class

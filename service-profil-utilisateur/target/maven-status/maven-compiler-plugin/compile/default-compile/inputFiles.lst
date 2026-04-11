@@ -1,0 +1,5 @@
+/home/lastking/Bureau/programantion-repartie/user-profile-service/src/main/java/com/example/user_profile_service/UserProfileServiceApplication.java
+/home/lastking/Bureau/programantion-repartie/user-profile-service/src/main/java/com/example/user_profile_service/controller/UserProfileController.java
+/home/lastking/Bureau/programantion-repartie/user-profile-service/src/main/java/com/example/user_profile_service/model/UserProfile.java
+/home/lastking/Bureau/programantion-repartie/user-profile-service/src/main/java/com/example/user_profile_service/repository/UserProfileRepository.java
+/home/lastking/Bureau/programantion-repartie/user-profile-service/src/main/java/com/example/user_profile_service/service/UserProfileService.java

@@ -1,0 +1,5 @@
+/home/lastking/Bureau/programantion-repartie/email-service/src/main/java/com/example/email_service/EmailServiceApplication.java
+/home/lastking/Bureau/programantion-repartie/email-service/src/main/java/com/example/email_service/controller/NotificationController.java
+/home/lastking/Bureau/programantion-repartie/email-service/src/main/java/com/example/email_service/dto/EmailRequest.java
+/home/lastking/Bureau/programantion-repartie/email-service/src/main/java/com/example/email_service/dto/SmsRequest.java
+/home/lastking/Bureau/programantion-repartie/email-service/src/main/java/com/example/email_service/service/NotificationService.java

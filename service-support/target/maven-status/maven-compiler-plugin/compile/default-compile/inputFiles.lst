@@ -1,0 +1,6 @@
+/home/lastking/Bureau/programantion-repartie/support-service/src/main/java/com/example/support_service/SupportServiceApplication.java
+/home/lastking/Bureau/programantion-repartie/support-service/src/main/java/com/example/support_service/controller/SupportTicketController.java
+/home/lastking/Bureau/programantion-repartie/support-service/src/main/java/com/example/support_service/model/SupportTicket.java
+/home/lastking/Bureau/programantion-repartie/support-service/src/main/java/com/example/support_service/model/TicketStatus.java
+/home/lastking/Bureau/programantion-repartie/support-service/src/main/java/com/example/support_service/repository/SupportTicketRepository.java
+/home/lastking/Bureau/programantion-repartie/support-service/src/main/java/com/example/support_service/service/SupportTicketService.java

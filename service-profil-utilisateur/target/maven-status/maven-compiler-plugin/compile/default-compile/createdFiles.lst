@@ -1,0 +1,5 @@
+com/example/user_profile_service/controller/UserProfileController.class
+com/example/user_profile_service/service/UserProfileService.class
+com/example/user_profile_service/repository/UserProfileRepository.class
+com/example/user_profile_service/UserProfileServiceApplication.class
+com/example/user_profile_service/model/UserProfile.class

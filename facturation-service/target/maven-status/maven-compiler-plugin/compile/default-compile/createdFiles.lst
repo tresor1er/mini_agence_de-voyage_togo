@@ -1,0 +1,5 @@
+com/example/facturation_service/repository/InvoiceRepository.class
+com/example/facturation_service/model/Invoice.class
+com/example/facturation_service/FacturationServiceApplication.class
+com/example/facturation_service/service/FacturationService.class
+com/example/facturation_service/controller/InvoiceController.class

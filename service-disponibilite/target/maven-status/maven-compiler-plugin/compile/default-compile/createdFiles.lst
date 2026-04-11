@@ -1,0 +1,5 @@
+com/example/availability_service/controller/AvailabilityController.class
+com/example/availability_service/AvailabilityServiceApplication.class
+com/example/availability_service/model/TrajetAvailability.class
+com/example/availability_service/service/AvailabilityService.class
+com/example/availability_service/repository/TrajetAvailabilityRepository.class

@@ -1,0 +1,5 @@
+/home/lastking/Bureau/programantion-repartie/analytics-service/src/main/java/com/example/analytics_service/AnalyticsServiceApplication.java
+/home/lastking/Bureau/programantion-repartie/analytics-service/src/main/java/com/example/analytics_service/controller/AnalyticsController.java
+/home/lastking/Bureau/programantion-repartie/analytics-service/src/main/java/com/example/analytics_service/model/AnalyticsEvent.java
+/home/lastking/Bureau/programantion-repartie/analytics-service/src/main/java/com/example/analytics_service/repository/AnalyticsEventRepository.java
+/home/lastking/Bureau/programantion-repartie/analytics-service/src/main/java/com/example/analytics_service/service/AnalyticsService.java

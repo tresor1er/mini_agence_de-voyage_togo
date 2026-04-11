@@ -1,0 +1,5 @@
+/home/lastking/Bureau/programantion-repartie/facturation-service/src/main/java/com/example/facturation_service/FacturationServiceApplication.java
+/home/lastking/Bureau/programantion-repartie/facturation-service/src/main/java/com/example/facturation_service/controller/InvoiceController.java
+/home/lastking/Bureau/programantion-repartie/facturation-service/src/main/java/com/example/facturation_service/model/Invoice.java
+/home/lastking/Bureau/programantion-repartie/facturation-service/src/main/java/com/example/facturation_service/repository/InvoiceRepository.java
+/home/lastking/Bureau/programantion-repartie/facturation-service/src/main/java/com/example/facturation_service/service/FacturationService.java
