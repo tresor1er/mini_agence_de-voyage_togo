@@ -38,15 +38,7 @@ Le backend est divisé en plusieurs microservices autonomes pour garantir l'évo
 
 ---
 
-## 📸 Aperçu du Projet (Screenshots)
 
-*(Vous pouvez ajouter ici vos propres captures d'écran en remplaçant les liens d'espace réservé ci-dessous par les images de votre application !)*
-
-| Page d'Accueil | Espace Utilisateur |
-| :---: | :---: |
-| ![Accueil](https://via.placeholder.com/400x250.png?text=Apercu+Application) | ![Dashboard](https://via.placeholder.com/400x250.png?text=Tableau+de+Bord) |
-
----
 
 ## 💻 Comment lancer le projet localement ?
 
