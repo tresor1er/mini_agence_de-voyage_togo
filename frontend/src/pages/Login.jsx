@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import axios from 'axios';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { Mail, Lock, LogIn } from 'lucide-react';
+import { authService } from '../config/api';
 
 const Login = () => {
   const [email, setEmail] = useState('');
@@ -23,10 +24,7 @@ const Login = () => {
     }
 
     try {
-      const res = await axios.post('http://localhost:8081/api/auth/login', {
-        email, 
-        motDePasse: password
-      });
+      const res = await authService.login(email, password);
       
       // Sauvegarder le token et les données utilisateur
       localStorage.setItem('authToken', res.data.token || '');

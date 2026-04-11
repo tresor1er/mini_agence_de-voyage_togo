@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
 import { Mail, Lock, User, Phone } from 'lucide-react';
+import { authService } from '../config/api';
 
 const Register = () => {
   const [formData, setFormData] = useState({
@@ -42,12 +43,12 @@ const Register = () => {
 
     setLoading(true);
     try {
-      const res = await axios.post('http://localhost:8081/api/auth/register', {
-        nom: formData.nom,
-        email: formData.email,
-        motDePasse: formData.motDePasse,
-        telephone: formData.telephone,
-      });
+      const res = await authService.register(
+        formData.email,
+        formData.motDePasse,
+        formData.nom,
+        formData.telephone
+      );
       
       localStorage.setItem('authToken', res.data.token || '');
       localStorage.setItem('userId', res.data.userId || '');

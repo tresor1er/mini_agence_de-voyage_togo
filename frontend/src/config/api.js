@@ -41,7 +41,7 @@ apiClient.interceptors.request.use((config) => {
 // Services d'authentification
 export const authService = {
   login: (email, motDePasse) => apiClient.post(`${API_AUTH}/login`, { email, motDePasse }),
-  register: (email, motDePasse, nom) => apiClient.post(`${API_AUTH}/register`, { email, motDePasse, nom }),
+  register: (email, motDePasse, nom, telephone) => apiClient.post(`${API_AUTH}/register`, { email, motDePasse, nom, telephone }),
   logout: () => localStorage.removeItem('authToken'),
 };
 
