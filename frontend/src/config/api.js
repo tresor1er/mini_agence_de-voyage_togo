@@ -4,7 +4,7 @@ import axios from 'axios';
 // En local, on utilise le Proxy sur 8080. En ligne, on utilise le tunnel.
 const BASE_URL = window.location.hostname === 'localhost' 
     ? 'http://localhost:8080' 
-    : 'https://minitogo-api.loca.lt';
+    : 'https://ec71448475e066.lhr.life';
 
 // Configuration API centralisée (via Proxy)
 const API_GATEWAY = `${BASE_URL}/api/gateway`;
